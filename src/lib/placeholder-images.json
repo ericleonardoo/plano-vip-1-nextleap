@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Paisagem de selva clara e exuberante",
+      "imageUrl": "https://picsum.photos/seed/jungle1/1920/1080",
+      "imageHint": "jungle"
+    },
+    {
+      "id": "case-study-1",
+      "description": "Equipe em uma reunião em um escritório moderno",
+      "imageUrl": "https://picsum.photos/seed/cs1/600/400",
+      "imageHint": "office meeting"
+    },
+    {
+      "id": "case-study-2",
+      "description": "Uma equipe de startup diversificada colaborando",
+      "imageUrl": "https://picsum.photos/seed/cs2/600/400",
+      "imageHint": "startup team"
+    },
+    {
+      "id": "case-study-3",
+      "description": "Interior de uma loja de varejo moderna",
+      "imageUrl": "https://picsum.photos/seed/cs3/600/400",
+      "imageHint": "shopping retail"
+    },
+    {
+      "id": "blog-1",
+      "description": "Pessoa trabalhando em um setup de home office",
+      "imageUrl": "https://picsum.photos/seed/blog1/600/400",
+      "imageHint": "remote work"
+    },
+    {
+      "id": "blog-2",
+      "description": "Visualização abstrata de inteligência artificial",
+      "imageUrl": "https://picsum.photos/seed/blog2/600/400",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "blog-3",
+      "description": "Membros da equipe colaborando em um espaço de trabalho criativo",
+      "imageUrl": "https://picsum.photos/seed/blog3/600/400",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "blog-4",
+      "description": "Gráfico do mercado de ações em uma tela",
+      "imageUrl": "https://picsum.photos/seed/blog4/600/400",
+      "imageHint": "stock market"
+    },
+    {
+      "id": "about-us-hero",
+      "description": "Um grupo de profissionais olhando com confiança",
+      "imageUrl": "https://picsum.photos/seed/about/1200/600",
+      "imageHint": "team portrait"
+    },
+    {
+      "id": "contact-hero",
+      "description": "Close de uma mão usando um telefone antigo",
+      "imageUrl": "https://picsum.photos/seed/contact/1200/500",
+      "imageHint": "contact telephone"
+    }
+  ]
+}
